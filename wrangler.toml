@@ -1,0 +1,8 @@
+#:schema node_modules/wrangler/config-schema.json
+
+compatibility_date = "2025-11-17"
+main = "src/index.ts"
+name = "eegnetwork-decap-proxy"
+
+[vars]
+GITHUB_REPO_PRIVATE = "1"
